@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>肉坦俱乐部_健身增肌训练社群_力量训练与体格成长</title>
+<meta name="description" content="肉坦俱乐部是专注健身增肌、力量训练与体格成长的城市健身社群，提供训练计划、营养搭配、赛事活动与会员互助交流。">
+<meta name="keywords" content="肉坦俱乐部,健身增肌,力量训练,增肌社群,体格成长">
+<meta name="author" content="肉坦俱乐部">
+<meta property="og:title" content="肉坦俱乐部_健身增肌训练社群">
+<meta property="og:description" content="专注健身增肌与力量训练的城市健身社群，让每一次训练都有记录、有伙伴、有反馈。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1f4e46;
+  --primary-dark:#163a34;
+  --primary-light:#2f6d61;
+  --accent:#e8743b;
+  --accent-dark:#c85e2a;
+  --ink:#1d2a2a;
+  --muted:#5c6b6a;
+  --line:#d9e2e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,58,52,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+ul{margin:0;padding:0;list-style:none}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:64px;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.06em;
+  color:var(--primary-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.72rem;height:.72rem;border-radius:3px;
+  background:var(--accent);display:inline-block;transform:rotate(45deg);
+}
+.nav-toggle{
+  display:none;flex-direction:column;gap:5px;padding:.5rem;
+  border:1px solid var(--line);border-radius:10px;background:var(--card);
+}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--primary-dark);border-radius:2px}
+.nav-links{display:flex;align-items:center;gap:.35rem}
+.nav-links a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e6f0ee;color:var(--primary-dark);outline:none}
+.nav-links a.active{background:var(--primary);color:#fff}
+.nav-cta{
+  margin-left:.5rem;padding:.55rem 1.1rem;border-radius:999px;
+  background:var(--accent);color:#fff;font-weight:700;font-size:.92rem;
+  transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:var(--accent-dark);transform:translateY(-1px)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#163a34 0%,#1f4e46 55%,#2f6d61 100%);
+  color:#eaf4f2;padding:3.6rem 0 3.2rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8rem;top:-8rem;width:24rem;height:24rem;
+  border-radius:50%;background:radial-gradient(circle,rgba(232,116,59,.35),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;
+  background:rgba(255,255,255,.14);padding:.3rem .85rem;border-radius:999px;
+  color:#d7ece7;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.28;margin:0 0 1rem;font-weight:800;letter-spacing:.01em}
+.hero p.lead{font-size:1.06rem;color:#c8ded9;margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.8rem 1.5rem;border-radius:999px;font-weight:700;
+  transition:transform .2s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,116,59,.35)}
+.btn-primary:hover{background:var(--accent-dark);transform:translateY(-2px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.4);color:#eaf4f2}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-visual img{border-radius:var(--radius);box-shadow:0 18px 40px rgba(0,0,0,.28);object-fit:cover;width:100%;max-height:420px}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.35rem;color:#fff}
+.hero-stats div span{font-size:.85rem;color:#9fc3bc}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .tag{
+  color:var(--accent-dark);font-size:.82rem;font-weight:800;letter-spacing:.16em;
+  display:block;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .7rem;color:var(--primary-dark);line-height:1.35}
+.section-head p{margin:0;color:var(--muted)}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--primary-dark)}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-text p{color:var(--muted);margin:0 0 1rem}
+.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.2rem}
+.feature-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.7rem .9rem;font-size:.92rem;color:var(--primary-dark);font-weight:600;
+  display:flex;align-items:center;gap:.5rem;
+}
+.feature-list li::before{content:"✓";color:var(--accent);font-weight:800}
+
+/* 训练项目卡片 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.9rem;color:var(--muted);transition:.2s;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.chip.on{background:var(--primary);color:#fff;border-color:var(--primary)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(22,58,52,.16)}
+.card img{height:170px;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.pill{font-size:.76rem;background:#e8f1ef;color:var(--primary-dark);padding:.2rem .6rem;border-radius:999px;font-weight:700}
+.like-btn{display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;color:var(--muted);transition:.2s}
+.like-btn:hover{color:var(--accent-dark)}
+.like-btn.liked{color:var(--accent-dark);font-weight:700}
+
+/* 训练理念 & 步骤 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{
+  background:var(--card);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  border:1px solid var(--line);position:relative;transition:.25s;
+}
+.step:hover{border-color:var(--primary-light);box-shadow:var(--shadow)}
+.step .num{
+  font-size:1.6rem;font-weight:800;color:var(--accent);line-height:1;
+  display:block;margin-bottom:.6rem;
+}
+.step p{margin:.4rem 0 0;font-size:.92rem;color:var(--muted)}
+
+/* 会员故事 */
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.story{
+  background:var(--card);border-radius:var(--radius);padding:1.4rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.8rem;
+}
+.story blockquote{margin:0;font-size:.95rem;color:var(--ink)}
+.story .who{display:flex;align-items:center;gap:.7rem;margin-top:auto}
+.story .who img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:0 0 46px}
+.story .who b{display:block;font-size:.95rem;color:var(--primary-dark)}
+.story .who span{font-size:.82rem;color:var(--muted)}
+.save-btn{
+  align-self:flex-start;font-size:.84rem;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .8rem;color:var(--muted);transition:.2s;
+}
+.save-btn.saved{background:#e8f1ef;border-color:var(--primary-light);color:var(--primary-dark);font-weight:700}
+
+/* 活动 / 资讯 */
+.news{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:1.2rem}
+.news-item{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;box-shadow:var(--shadow);transition:.25s;
+}
+.news-item:hover{transform:translateY(-4px)}
+.news-item img{height:160px;object-fit:cover}
+.news-inner{padding:1rem 1.1rem 1.2rem}
+.news-inner time{font-size:.8rem;color:var(--accent-dark);font-weight:700;letter-spacing:.05em}
+.news-inner h3{margin:.4rem 0 .5rem}
+.news-inner p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:52rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:700;color:var(--primary-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:1rem;
+}
+.faq-q::after{content:"+";color:var(--accent);font-size:1.3rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--muted);font-size:.95rem}
+.faq-item.open .faq-a{max-height:360px;padding:0 1.2rem 1.1rem}
+
+/* 加入表单 */
+.join{
+  background:linear-gradient(135deg,#1f4e46,#2f6d61);color:#eaf4f2;
+  border-radius:20px;padding:2.4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.join h2{color:#fff}
+.join p{color:#c8ded9;margin:.4rem 0 0}
+.join-form{background:rgba(255,255,255,.1);border-radius:14px;padding:1.3rem;display:grid;gap:.7rem}
+.join-form input,.join-form select{
+  width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.94);color:var(--ink);font-size:.95rem;
+}
+.join-form button{
+  padding:.78rem;border-radius:10px;background:var(--accent);color:#fff;font-weight:800;
+  transition:.2s;
+}
+.join-form button:hover{background:var(--accent-dark)}
+.form-msg{font-size:.86rem;color:#ffe1cf;min-height:1.2em}
+
+/* 页脚 */
+.site-footer{background:#122b27;color:#a8c4bf;padding:2.6rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#eaf4f2;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#a8c4bf;transition:.2s}
+.site-footer a:hover{color:#fff}
+.footer-links li{margin-bottom:.45rem}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.85rem;color:#7fa19c;
+}
+.tool-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.8rem}
+.tool-btn{
+  border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.35rem .9rem;
+  color:#d3e6e2;font-size:.84rem;transition:.2s;
+}
+.tool-btn:hover{background:rgba(255,255,255,.14);color:#fff}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;font-size:1.1rem;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 20px rgba(22,58,52,.3);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--primary-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .about-grid{grid-template-columns:1fr}
+  .cards,.stories{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .news{grid-template-columns:1fr 1fr}
+  .join{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:64px;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem}
+  .nav-cta{margin:.4rem 0 0}
+  section{padding:2.6rem 0}
+  .cards,.stories,.steps,.news{grid-template-columns:1fr}
+  .feature-list{grid-template-columns:1fr}
+  .join{padding:1.6rem}
+  .hero{padding:2.6rem 0 2.2rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"肉坦俱乐部",
+  "alternateName":"肉坦健身增肌俱乐部",
+  "url":"https://www.routanclub.example/",
+  "description":"肉坦俱乐部是专注健身增肌、力量训练与体格成长的城市健身社群，提供训练计划、营养搭配、赛事活动与会员互助交流。",
+  "foundingDate":"2019",
+  "areaServed":"中国",
+  "slogan":"让每一次训练都有记录",
+  "sameAs":["https://weibo.com/routanclub","https://www.douyin.com/routanclub"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="肉坦俱乐部 首页">肉坦俱乐部</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#about">俱乐部介绍</a>
+      <a href="#training">训练项目</a>
+      <a href="#path">成长路径</a>
+      <a href="#story">会员故事</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join" class="nav-cta">加入肉坦</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">城市健身增肌社群 · 2019 年至今</span>
+        <h1 id="hero-title">肉坦俱乐部：让每一次增肌训练都有记录、有伙伴、有反馈</h1>
+        <p class="lead">肉坦俱乐部面向想要稳定增肌、提升力量与改善体格的训练者。我们以周期化力量训练为核心，配合营养搭配与恢复管理，帮助会员在十二周内看清自己的变化，而不是靠感觉训练。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">预约首次体测</a>
+          <a class="btn btn-ghost" href="#training">查看训练项目</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200+</strong><span>累计加入会员</span></div>
+          <div><strong>48 周</strong><span>年度训练周期</span></div>
+          <div><strong>12 城</strong><span>线下训练据点</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=70" alt="肉坦俱乐部会员在力量区进行杠铃深蹲训练" loading="eager" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- 俱乐部介绍 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">关于肉坦</span>
+        <h2 id="about-title">我们相信，增肌不是拼意志，而是拼方法</h2>
+        <p>肉坦俱乐部把复杂的力量训练原理，拆成普通上班族也能执行的增肌计划和力量训练安排，让肌肉增长成为可以预期的结果。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=70" alt="肉坦俱乐部教练在室内训练场指导会员进行哑铃力量训练" loading="lazy" width="900" height="600">
+        </div>
+        <div class="about-text">
+          <h3>从一间小训练房开始的肉坦俱乐部</h3>
+          <p>肉坦俱乐部最初只有七位训练伙伴，他们把每周三次的力量训练记录下来，互相核对卧推、深蹲与硬拉的数据。后来来的会员越来越多，我们发现真正稀缺的不是器械，而是清晰的目标、可持续的计划和愿意互相监督的人。</p>
+          <p>如今肉坦俱乐部把训练、饮食与恢复放在同一张进度表上。每位会员都会拿到一份以周为单位的增肌训练计划，教练按训练记录调整组数与重量，营养顾问同步检查蛋白质与热量摄入，社群则在训练日互相提醒打卡。</p>
+          <p>我们不做速成承诺，也不鼓励极端节食。肉坦俱乐部倡导的是长期主义的体格成长：稳步提升力量训练总量，合理控制体脂，让身体在一整年里持续向上。</p>
+          <ul class="feature-list">
+            <li>周期化增肌训练计划</li>
+            <li>每周训练数据复盘</li>
+            <li>体成分定期追踪</li>
+            <li>会员互助打卡社群</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 训练项目 -->
+  <section id="training" aria-labelledby="training-title" style="background:#eef5f3">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">训练项目</span>
+        <h2 id="training-title">按目标筛选适合你的肉坦俱乐部训练方式</h2>
+        <p>点击标签筛选：无论你是刚开始接触健身增肌，还是想突破力量训练平台期，都能在这里找到匹配的项目。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="训练项目筛选">
+        <button class="chip on" data-filter="all">全部项目</button>
+        <button class="chip" data-filter="basic">新手入门</button>
+        <button class="chip" data-filter="strength">力量训练</button>
+        <button class="chip" data-filter="nutrition">营养搭配</button>
+        <button class="chip" data-filter="mobility">恢复与灵活</button>
+      </div>
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-cat="basic">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="新手会员在肉坦俱乐部练习基础深蹲动作" loading="lazy" width="800" height="530">
+          <div class="card-body">
+            <span class="pill">新手入门</span>
+            <h3>十二周增肌启动课</h3>
+            <p>从动作模式开始建立正确发力习惯，完成第一阶段的健身增肌适应，学会记录自己的训练重量与组数。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like="0">♡ 赞 <span class="like-num">126</span></button>
+              <span style="font-size:.82rem;color:var(--muted)">小班 8 人</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="strength">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=800&q=70" alt="力量训练课中会员进行杠铃卧推练习" loading="lazy" width="800" height="530">
+          <div class="card-body">
+            <span class="pill">力量训练</span>
+            <h3>三大项力量提升班</h3>
+            <p>围绕深蹲、卧推、硬拉设计周期化训练，按周调整强度与容量，帮助会员稳定突破力量平台期。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like="1">♡ 赞 <span class="like-num">203</span></button>
+              <span style="font-size:.82rem;color:var(--muted)">每周 3 练</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nutrition">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70" alt="增肌期营养搭配餐盘：优质蛋白与复合碳水" loading="lazy" width="800" height="530">
+          <div class="card-body">
+            <span class="pill">营养搭配</span>
+            <h3>增肌期营养方案</h3>
+            <p>结合会员作息与口味给出热量与蛋白质目标，提供可执行的日常搭配建议，避免盲目加餐。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like="2">♡ 赞 <span class="like-num">178</span></button>
+              <span style="font-size:.82rem;color:var(--muted)">每月复测</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mobility">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=70" alt="会员在训练后做拉伸与关节灵活性恢复练习" loading="lazy" width="800" height="530">
+          <div class="card-body">
+            <span class="pill">恢复与灵活</span>
+            <h3>训练后恢复与拉伸</h3>
+            <p>针对髋、肩、踝三个关键关节设计灵活性与放松流程，让高强度力量训练后的身体更快恢复。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like="3">♡ 赞 <span class="like-num">94</span></button>
+              <span style="font-size:.82rem;color:var(--muted)">随堂开放</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="strength">
+          <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?auto=format&fit=crop&w=800&q=70" alt="团课中会员使用壶铃进行力量耐力训练" loading="lazy" width="800" height="530">
+          <div class="card-body">
+            <span class="pill">力量训练</span>
+            <h3>功能力量小团课</h3>
+            <p>用壶铃、雪橇与自重训练提升整体力量耐力，适合希望改善体能、支撑增肌训练量的会员。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like="4">♡ 赞 <span class="like-num">141</span></button>
+              <span style="font-size:.82rem;color:var(--muted)">45 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basic">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=70" alt="教练为刚入门的会员讲解器械使用与训练记录方法" loading="lazy" width="800" height="530">
+          <div class="card-body">
+            <span class="pill">新手入门</span>
+            <h3>体测与训练建档</h3>
+            <p>首次加入肉坦俱乐部即可完成体成分与基础力量评估，建立个人训练台账，明确接下来的增肌目标。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-like="5">♡ 赞 <span class="like-num">112</span></button>
+              <span style="font-size:.82rem;color:var(--muted)">免费体验</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 成长路径 -->
+  <section id="path" aria-labelledby="path-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">成长路径</span>
+        <h2 id="path-title">肉坦俱乐部的一整年，是四段清晰的成长节奏</h2>
+        <p>体格成长需要节律。我们把一年的训练分成四个阶段，每段都有明确的目标与检验方式。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="num">01</span>
+          <h3>动作与记录</h3>
+          <p>先把动作模式和训练习惯建立起来，学会用重量、次数、组数记录每一次力量训练。</p>
+        </div>
+        <div class="step">
+          <span class="num">02</span>
+          <h3>容量累积</h3>
+          <p>在动作稳定的基础上逐步提高训练容量，配合营养搭配保证增肌需要的热量与蛋白质。</p>
+        </div>
+        <div class="step">
+          <span class="num">03</span>
+          <h3>强度突破</h3>
+          <p>进入力量训练强化阶段，通过周期化安排冲击个人记录，同时加强恢复与睡眠管理。</p>
+        </div>
+        <div class="step">
+          <span class="num">04</span>
+          <h3>减脂与巩固</h3>
+          <p>在高强度周期后适度控制体脂，保留力量水平，让体格的线条和状态更加均衡。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 会员故事 -->
+  <section id="story" aria-labelledby="story-title" style="background:#eef5f3">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">会员故事</span>
+        <h2 id="story-title">他们在肉坦俱乐部完成了自己的体格成长</h2>
+        <p>不同起点、不同目标，但共同点是：把训练变成生活的一部分。</p>
+      </div>
+      <div class="stories">
+
+        <article class="story">
+          <blockquote>“以前在健身房就是随便练练，加入肉坦俱乐部后第一次看清自己每周的重量变化。三个月卧推从 40 公斤到 65 公斤，肌肉增长的感受非常具体。”</blockquote>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=70" alt="肉坦俱乐部会员 林哲 的头像" loading="lazy" width="160" height="160">
+            <div>
+              <b>林哲</b>
+              <span>会员 3 年 · 程序员</span>
+            </div>
+          </div>
+          <button class="save-btn" data-save="0">☆ 收藏故事</button>
+        </article>
+
+        <article class="story">
+          <blockquote>“作为女生我一直怕力量训练会变壮，教练给我讲了增肌和体脂的关系，还帮我做了营养搭配。半年后体态明显改善，力量训练反而让我更自信。”</blockquote>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=70" alt="肉坦俱乐部会员 苏晴 的头像" loading="lazy" width="160" height="160">
+            <div>
+              <b>苏晴</b>
+              <span>会员 1 年 · 设计师</span>
+            </div>
+          </div>
+          <button class="save-btn" data-save="1">☆ 收藏故事</button>
+        </article>
+
+        <article class="story">
+          <blockquote>“肉坦俱乐部的社群打卡是真的有用，训练日有人盯着你的训练记录，偷懒的次数少了很多。现在深蹲已经稳定在自身体重的一点五倍。”</blockquote>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=70" alt="肉坦俱乐部会员 周航 的头像" loading="lazy" width="160" height="160">
+            <div>
+              <b>周航</b>
+              <span>会员 2 年 · 销售经理</span>
+            </div>
+          </div>
+          <button class="save-btn" data-save="2">☆ 收藏故事</button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态资讯 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">动态资讯</span>
+        <h2 id="news-title">肉坦俱乐部近期活动与训练观察</h2>
+        <p>了解社群动态、训练方法与线下活动安排，让增肌计划更贴近真实生活。</p>
+      </div>
+      <div class="news">
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=800&q=70" alt="肉坦俱乐部年度力量挑战赛现场" loading="lazy" width="800" height="520">
+          <div class="news-inner">
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+            <h3>年度力量挑战赛落幕，86 位会员刷新个人纪录</h3>
+            <p>肉坦俱乐部年度力量挑战赛在周末举行，比赛设深蹲、卧推与硬拉三个项目。参赛会员在过去一年的训练中累计完成超过两万组力量训练。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&w=800&q=70" alt="肉坦俱乐部增肌训练课上的动作讲解" loading="lazy" width="800" height="520">
+          <div class="news-inner">
+            <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+            <h3>冬季增肌训练营开放报名，新增恢复日课程</h3>
+            <p>针对冬季训练特点，新一期增肌训练营增加了恢复日课程与柔韧训练模块，帮助会员在提高训练量的同时降低疲劳累积。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="增肌期日常餐食搭配示例" loading="lazy" width="800" height="520">
+          <div class="news-inner">
+            <time datetime="2026-09-30">2026 年 9 月 30 日</time>
+            <h3>营养搭配公开课：如何用简单食材满足增肌需求</h3>
+            <p>公开课围绕日常工作餐如何搭配展开，重点讲解蛋白质来源、碳水化合物时机以及外食情况下的选择思路。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">加入肉坦俱乐部之前，你可能想问</h2>
+        <p>点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我是完全的新手，适合加入肉坦俱乐部吗？</button>
+          <div class="faq-a"><p>适合。肉坦俱乐部的新手入门课会从动作模式和训练习惯讲起，教练会先做体测与训练建档，再安排循序渐进的增肌计划。你不需要有训练基础，只需要每周稳定出现。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每周需要训练几次才能看到变化？</button>
+          <div class="faq-a"><p>多数会员每周安排 3 至 4 次力量训练。频率比单次强度更重要，肉坦俱乐部会根据你的作息给出可执行的训练安排，并配合营养搭配与恢复建议，让变化稳定出现。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">女性会员做力量训练会变壮吗？</button>
+          <div class="faq-a"><p>合理的力量训练更常见的结果是体态改善与力量提升。肉坦俱乐部会结合体成分追踪调整训练容量与饮食结构，让身材变化更符合会员自己的目标。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">肉坦俱乐部的营养搭配方案需要额外付费吗？</button>
+          <div class="faq-a"><p>年度会员包含基础的营养搭配咨询与每月复测。如需更细化的每日饮食记录辅导，可以选择进阶服务，具体以入会时确认的方案为准。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">训练记录是怎么保存和查看的？</button>
+          <div class="faq-a"><p>每位会员在肉坦俱乐部都有个人训练台账，记录每次训练的负重、组数与感受。教练每两周与你复盘一次，把数据转成下一阶段的增肌训练计划。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="join">
+        <div>
+          <h2 id="join-title">预约肉坦俱乐部的首次体测</h2>
+          <p>留下你的基本信息，我们会安排一次体成分与基础力量评估，并给出适合你当前状态的增肌训练建议。名额按周开放，先到先约。</p>
+          <div class="tool-row">
+            <button class="tool-btn" id="copyLink">复制本页链接</button>
+            <button class="tool-btn" id="shareTip">分享给训练伙伴</button>
+          </div>
+        </div>
+        <form class="join-form" id="joinForm" novalidate>
+          <label for="jName" style="font-size:.85rem;color:#c8ded9">称呼</label>
+          <input id="jName" name="name" type="text" placeholder="请输入你的称呼" autocomplete="name">
+          <label for="jPhone" style="font-size:.85rem;color:#c8ded9">联系方式</label>
+          <input id="jPhone" name="phone" type="tel" placeholder="手机号或常用邮箱" autocomplete="tel">
+          <label for="jGoal" style="font-size:.85rem;color:#c8ded9">训练目标</label>
+          <select id="jGoal" name="goal">
+            <option value="增肌">增肌为主</option>
+            <option value="力量">提升力量</option>
+            <option value="减脂">减脂塑形</option>
+            <option value="体能">改善体能</option>
+          </select>
+          <button type="submit">提交预约</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>肉坦俱乐部</h3>
+        <p>专注健身增肌与力量训练的城市健身社群，用周期化计划、营养搭配与会员互助，陪伴每一次体格成长。</p>
+      </div>
+      <div>
+        <h3>训练项目</h3>
+        <ul class="footer-links">
+          <li><a href="#training">十二周增肌启动课</a></li>
+          <li><a href="#training">三大项力量提升班</a></li>
+          <li><a href="#training">增肌期营养方案</a></li>
+          <li><a href="#training">训练后恢复与拉伸</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul class="footer-links">
+          <li><a href="#about">俱乐部介绍</a></li>
+          <li><a href="#path">成长路径</a></li>
+          <li><a href="#story">会员故事</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与加入</h3>
+        <ul class="footer-links">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">预约首次体测</a></li>
+          <li><span>训练据点：12 座城市</span></li>
+          <li><span>服务时间：周一至周日 10:00–22:00</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 肉坦俱乐部 · 保留所有权利</span>
+      <span>肉坦俱乐部 · 健身增肌 · 力量训练 · 体格成长</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 训练项目筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? 'flex' : 'none';
+      });
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        numEl.textContent = n + 1;
+        btn.firstChild.textContent = '♥ 已赞 ';
+        showToast('已为这个训练项目点赞');
+      } else {
+        numEl.textContent = n - 1;
+        btn.firstChild.textContent = '♡ 赞 ';
+      }
+    });
+  });
+
+  /* 收藏故事 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏故事';
+      showToast(saved ? '已收藏该会员故事' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 加入表单 */
+  var form = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('jName').value.trim();
+    var contact = document.getElementById('jPhone').value.trim();
+    if(!name){
+      formMsg.textContent = '请先填写你的称呼。';
+      return;
+    }
+    if(contact.length < 5){
+      formMsg.textContent = '请填写有效的手机号或邮箱，方便我们联系你。';
+      return;
+    }
+    formMsg.textContent = '预约已收到，' + name + '。我们会在 1 个工作日内与你确认体测时间。';
+    form.reset();
+    showToast('预约提交成功');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: '肉坦俱乐部', text: '一起加入肉坦俱乐部，练出想要的体格。', url: window.location.href })
+        .catch(function(){});
+    } else {
+      showToast('把本页链接发给你的训练伙伴，一起加入肉坦俱乐部');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = ['top','about','training','path','story','news','faq','join'];
+  var navAnchors = document.querySelectorAll('#navLinks a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos){ current = id; }
+    });
+    navAnchors.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', href === current && !a.classList.contains('nav-cta'));
+    });
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
