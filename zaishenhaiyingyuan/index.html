@@ -1,0 +1,1224 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深海影院_巨幕杜比全景声影厅_在线选座电影购票</title>
+<meta name="description" content="深海影院是一家主打巨幕杜比全景声的现代影城，提供在线选座购票、会员储值、包场定制与影讯票价查询，带来沉浸式观影体验。">
+<meta name="keywords" content="深海影院,深海影院影城,深海影院在线选座,深海影院电影票,深海影院影讯">
+<meta property="og:title" content="深海影院_巨幕杜比全景声影厅_在线选座电影购票">
+<meta property="og:description" content="深海影院提供巨幕杜比全景声影厅、在线选座购票、会员权益与包场定制服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#0b2a3a;
+  --ink-soft:#1d4257;
+  --deep:#062532;
+  --deep-2:#0a3547;
+  --aqua:#12a3b8;
+  --aqua-2:#31c6d6;
+  --aqua-soft:#d8f2f6;
+  --gold:#e0b34a;
+  --paper:#f4fafb;
+  --line:rgba(11,42,58,.12);
+  --shadow:0 10px 34px rgba(6,37,50,.14);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::selection{background:var(--aqua-2);color:#03212c}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ---------- 顶部 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--deep),var(--deep-2) 60%,#0d4358);
+  color:#d5eef4;font-size:.8rem;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar .dot{color:var(--aqua-2)}
+
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,250,251,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.navrow{display:flex;align-items:center;gap:1rem;padding:.7rem 0;min-height:64px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--aqua),#0b6f86);
+  color:#eafcff;font-size:1.1rem;box-shadow:0 6px 16px rgba(18,163,184,.4);
+}
+.logo small{display:block;font-weight:500;font-size:.66rem;color:var(--ink-soft);letter-spacing:2px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;align-items:center}
+nav.main a{
+  padding:.55rem .85rem;border-radius:10px;font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover{background:var(--aqua-soft);color:#065066}
+.btn-buy{
+  background:linear-gradient(135deg,var(--aqua),#0a7a91);color:#eefdff!important;
+  padding:.58rem 1.1rem;border-radius:999px;font-weight:700;box-shadow:0 6px 18px rgba(12,122,145,.35);
+  transition:transform .18s,box-shadow .18s;
+}
+.btn-buy:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(12,122,145,.45)}
+.burger{display:none;margin-left:auto;font-size:1.4rem;padding:.3rem .6rem;border-radius:10px;border:1px solid var(--line);background:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#e9f8fb;overflow:hidden;
+  background:radial-gradient(120% 120% at 15% 0%,#0d475e 0%,var(--deep) 55%,#041b25 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(closest-side at 78% 30%,rgba(49,198,214,.28),transparent 65%);
+  pointer-events:none;
+}
+.hero .inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:.18em;
+  color:var(--aqua-2);border:1px solid rgba(49,198,214,.4);padding:.3rem .8rem;border-radius:999px;
+  background:rgba(49,198,214,.09);
+}
+.hero h1{font-size:clamp(2rem,4.4vw,3.15rem);line-height:1.22;margin:1.1rem 0 .9rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{font-size:1.02rem;color:#bfe3ec;max-width:38rem;margin:0 0 1.7rem}
+.hero .cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn-primary{
+  background:linear-gradient(135deg,var(--aqua-2),var(--aqua));
+  color:#04222c;font-weight:800;padding:.85rem 1.6rem;border-radius:999px;
+  box-shadow:0 12px 28px rgba(18,163,184,.4);transition:transform .2s,box-shadow .2s;
+}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(18,163,184,.55)}
+.btn-ghost{
+  border:1px solid rgba(191,227,236,.45);color:#d9f2f8;padding:.85rem 1.5rem;border-radius:999px;
+  font-weight:600;transition:background .2s,border-color .2s;
+}
+.btn-ghost:hover{background:rgba(49,198,214,.14);border-color:var(--aqua-2)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(191,227,236,.22);
+  box-shadow:0 26px 60px rgba(0,0,0,.45);
+  animation:floaty 7s ease-in-out infinite;
+}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.hero-figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  position:relative;z-index:2;padding:0 0 3rem;
+}
+.hero-stats .stat{
+  background:rgba(255,255,255,.06);border:1px solid rgba(191,227,236,.16);
+  border-radius:14px;padding:.9rem 1rem;text-align:center;
+}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--aqua-2);line-height:1.3}
+.hero-stats span{font-size:.78rem;color:#a9cfda}
+
+/* ---------- 通用 section ---------- */
+section{padding:4.2rem 0}
+.sec-head{max-width:56rem;margin-bottom:2rem}
+.sec-head .tag{
+  font-size:.76rem;letter-spacing:.18em;color:var(--aqua);font-weight:800;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.5rem,2.8vw,2.05rem);margin:.4rem 0 .7rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:0}
+.alt{background:#eef7f9}
+.dark{background:linear-gradient(160deg,#072d3c,#0a3a4d);color:#d8f0f6}
+.dark .sec-head p{color:#a6c9d4}
+.dark .sec-head .tag{color:var(--gold)}
+
+/* ---------- 关于 ---------- */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.about-grid p{color:var(--ink-soft);margin:0 0 1rem}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.about-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem}
+.about-list li::before{
+  content:"◆";color:var(--aqua);font-size:.7rem;line-height:1.9;flex:none;
+}
+.about-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.about-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* ---------- 影厅卡片 ---------- */
+.halls{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.hall-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+  cursor:pointer;
+}
+.hall-card:hover,.hall-card.is-active{
+  transform:translateY(-6px);box-shadow:0 18px 40px rgba(6,37,50,.18);border-color:var(--aqua-2);
+}
+.hall-card .thumb{position:relative;overflow:hidden}
+.hall-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.hall-card:hover img{transform:scale(1.06)}
+.hall-card .badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(6,37,50,.78);color:#bff2fb;
+  font-size:.72rem;padding:.25rem .7rem;border-radius:999px;letter-spacing:.06em;
+}
+.hall-card .body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.hall-card h3{margin:0;font-size:1.12rem}
+.hall-card p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.hall-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.6rem}
+.chip{
+  font-size:.74rem;background:var(--aqua-soft);color:#0a5f75;padding:.22rem .6rem;border-radius:8px;font-weight:600;
+}
+.hall-card .fav{
+  position:absolute;right:.8rem;top:.8rem;width:34px;height:34px;border-radius:50%;
+  background:rgba(255,255,255,.9);display:grid;place-items:center;font-size:1rem;color:#0a5f75;
+  transition:transform .18s,background .2s,color .2s;
+}
+.hall-card .fav:hover{transform:scale(1.12)}
+.hall-card .fav.on{background:var(--gold);color:#3b2a04}
+
+/* ---------- 正在热映 ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.45rem .5rem .45rem 1rem;flex:1 1 240px;min-width:220px;
+  box-shadow:0 4px 14px rgba(6,37,50,.06);
+}
+.search-box input{border:0;outline:0;flex:1;font-size:.94rem;background:transparent;color:var(--ink);min-width:0}
+.search-box button{
+  background:linear-gradient(135deg,var(--aqua),#0a7a91);color:#f0feff;border-radius:999px;
+  padding:.4rem 1rem;font-weight:700;font-size:.86rem;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.filters button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;font-weight:600;color:var(--ink-soft);transition:all .2s;
+}
+.filters button:hover{border-color:var(--aqua-2);color:#075b70}
+.filters button.on{background:var(--ink);color:#dff6fb;border-color:var(--ink)}
+.result-info{font-size:.86rem;color:var(--ink-soft);margin-bottom:1rem}
+.movies{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem}
+.movie{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.movie:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(6,37,50,.16)}
+.movie figure{margin:0;position:relative;overflow:hidden}
+.movie img{width:100%;aspect-ratio:2/3;object-fit:cover;transition:transform .5s}
+.movie:hover img{transform:scale(1.05)}
+.movie .score{
+  position:absolute;right:.7rem;bottom:.7rem;background:rgba(224,179,74,.95);color:#332403;
+  font-weight:800;font-size:.86rem;padding:.15rem .55rem;border-radius:8px;
+}
+.movie .info{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.movie h3{margin:0;font-size:1.05rem;line-height:1.4}
+.movie .sub{font-size:.82rem;color:#5b7c8a;margin:0}
+.movie .tags{display:flex;gap:.35rem;flex-wrap:wrap;margin:.1rem 0 .2rem}
+.movie .tags i{
+  font-style:normal;font-size:.72rem;background:#eef7f9;color:#0a5f75;border-radius:6px;padding:.15rem .5rem;
+}
+.movie .bar{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.5rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.84rem;color:#0a5f75;font-weight:700;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--aqua-2);background:var(--aqua-soft)}
+.like-btn.on{background:var(--aqua);color:#fff;border-color:var(--aqua)}
+.ticket-btn{
+  margin-left:auto;font-size:.84rem;font-weight:700;color:#fff;background:linear-gradient(135deg,#0f7f96,#0a5f75);
+  border-radius:999px;padding:.38rem .95rem;transition:transform .18s,box-shadow .18s;
+}
+.ticket-btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(10,95,117,.35)}
+.heart-mini{font-size:.9rem}
+.btn-ghost-light{
+  display:inline-block;margin-top:1.8rem;border:1px solid var(--aqua);color:#075b70;
+  padding:.65rem 1.4rem;border-radius:999px;font-weight:700;font-size:.9rem;transition:all .2s;
+}
+.btn-ghost-light:hover{background:var(--aqua);color:#fff}
+
+/* ---------- 会员权益 ---------- */
+.member-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.member-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(191,227,236,.18);
+  border-radius:var(--radius);padding:1.5rem 1.35rem;transition:transform .25s,background .25s;
+}
+.member-card:hover{transform:translateY(-5px);background:rgba(255,255,255,.11)}
+.member-card .num{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(140deg,var(--gold),#c18f2a);color:#2d2103;margin-bottom:.9rem;
+}
+.member-card h3{margin:0 0 .5rem;font-size:1.05rem;color:#eafaff}
+.member-card p{margin:0;font-size:.9rem;color:#a9cdd8}
+.price-row{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:2.2rem;align-items:stretch}
+.price-card{
+  flex:1 1 240px;background:#fff;color:var(--ink);border-radius:var(--radius);padding:1.4rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.6rem;
+}
+.price-card h4{margin:0;font-size:1rem}
+.price-card .amount{font-size:1.9rem;font-weight:800;color:#0a7a91;line-height:1.2}
+.price-card ul{margin:.2rem 0 0;padding-left:1.1rem;font-size:.88rem;color:var(--ink-soft)}
+.price-card .pick{
+  margin-top:auto;background:var(--ink);color:#e0f7fc;border-radius:999px;padding:.55rem;
+  font-weight:700;font-size:.9rem;transition:background .2s;
+}
+.price-card .pick:hover{background:#0a7a91}
+
+/* ---------- 影讯 FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:60rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-item .q{
+  width:100%;text-align:left;padding:1rem 1.15rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:background .2s;
+}
+.faq-item .q:hover{background:#f0f9fb}
+.faq-item .q .ic{color:var(--aqua);font-size:1.15rem;transition:transform .25s;flex:none}
+.faq-item.open .q .ic{transform:rotate(45deg)}
+.faq-item .a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-item .a p{margin:0;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .a{max-height:420px}
+
+/* ---------- 资讯 ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(6,37,50,.15)}
+.news-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.news-card .body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.news-card .date{font-size:.76rem;color:#6b8b98;letter-spacing:.04em}
+.news-card h3{margin:0;font-size:1.02rem;line-height:1.45}
+.news-card p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.news-card .more{margin-top:auto;font-size:.85rem;font-weight:700;color:#0a7a91}
+
+/* ---------- 订阅 ---------- */
+.subscribe{
+  background:linear-gradient(135deg,#0b3d51,#072733);color:#dcf3f9;border-radius:22px;
+  padding:2.4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:0 22px 50px rgba(6,37,50,.3);
+}
+.subscribe h2{margin:.3rem 0 .6rem;font-size:clamp(1.35rem,2.6vw,1.85rem)}
+.subscribe p{margin:0;color:#a8cdd8;font-size:.94rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;min-width:0;border-radius:999px;border:1px solid rgba(191,227,236,.3);
+  background:rgba(255,255,255,.08);color:#eafaff;padding:.75rem 1.1rem;font-size:.92rem;outline:0;
+}
+.sub-form input::placeholder{color:#8fb3bf}
+.sub-form input:focus{border-color:var(--aqua-2);background:rgba(255,255,255,.14)}
+.sub-form button{
+  border-radius:999px;background:linear-gradient(135deg,var(--gold),#c4922c);color:#2c2002;
+  font-weight:800;padding:.75rem 1.6rem;font-size:.92rem;transition:transform .18s;
+}
+.sub-form button:hover{transform:translateY(-2px)}
+.form-note{font-size:.8rem;color:#8fb3bf;margin-top:.6rem;min-height:1.2rem}
+
+/* ---------- 页脚 ---------- */
+footer.site{background:#041c26;color:#9dbfca;padding:3rem 0 1.5rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(157,191,202,.16)}
+footer.site h4{color:#e2f6fb;font-size:.95rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer.site a:hover{color:var(--aqua-2)}
+.foot-brand p{color:#84aab7;font-size:.88rem;margin:.8rem 0 0;max-width:26rem}
+.foot-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.2rem;font-size:.82rem;color:#7da2af}
+
+/* ---------- 浮动组件 ---------- */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--aqua),#0a6f86);color:#f0feff;font-size:1.15rem;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(10,111,134,.45);
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,visibility .25s;z-index:70;
+}
+.totop.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:rgba(6,37,50,.94);color:#dff5fb;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.35);
+  opacity:0;visibility:hidden;transition:all .3s;z-index:90;border:1px solid rgba(49,198,214,.4);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+.modal{
+  position:fixed;inset:0;background:rgba(4,20,27,.62);display:grid;place-items:center;padding:1.2rem;
+  z-index:100;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+}
+.modal.show{opacity:1;visibility:visible}
+.modal .box{
+  background:#fff;border-radius:20px;max-width:480px;width:100%;padding:1.8rem;
+  box-shadow:0 26px 60px rgba(0,0,0,.35);transform:translateY(14px);transition:transform .28s;
+  position:relative;
+}
+.modal.show .box{transform:translateY(0)}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.92rem}
+.modal .close{
+  position:absolute;right:.9rem;top:.7rem;font-size:1.3rem;width:34px;height:34px;border-radius:50%;
+  color:var(--ink-soft);transition:background .2s;
+}
+.modal .close:hover{background:#eef7f9}
+.seat-row{display:grid;grid-template-columns:repeat(6,1fr);gap:.5rem;margin:.8rem 0 1.2rem}
+.seat-row button{
+  aspect-ratio:1;border-radius:10px;border:1px solid var(--line);font-size:.82rem;font-weight:700;
+  background:#f4fafb;color:var(--ink-soft);transition:all .18s;
+}
+.seat-row button:hover{border-color:var(--aqua-2)}
+.seat-row button.on{background:var(--aqua);color:#fff;border-color:var(--aqua)}
+.modal .confirm{
+  width:100%;background:linear-gradient(135deg,var(--aqua),#0a7a91);color:#fff;border-radius:999px;
+  padding:.7rem;font-weight:800;font-size:.94rem;transition:transform .18s;
+}
+.modal .confirm:hover{transform:translateY(-2px)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero .inner{grid-template-columns:1fr;gap:2rem;padding:3.2rem 0 3.6rem}
+  .hero-figure{order:-1;max-width:640px}
+  .about-grid{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr;padding:2rem 1.5rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:68px}
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(6,37,50,.14);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;gap:.15rem}
+  nav.main a{display:block;padding:.7rem .8rem}
+  .btn-buy{margin-top:.4rem;text-align:center}
+  .hero-stats{grid-template-columns:repeat(2,1fr);padding-bottom:2.2rem}
+  section{padding:3rem 0}
+  .topbar .wrap{font-size:.74rem}
+  .subscribe{padding:1.6rem 1.2rem;border-radius:18px}
+  .modal .box{padding:1.4rem}
+  .seat-row{grid-template-columns:repeat(4,1fr)}
+}
+@media (max-width:480px){
+  .hero-stats b{font-size:1.25rem}
+  .foot-grid{grid-template-columns:1fr}
+  .movies{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"深海影院",
+  "description":"深海影院是一家主打巨幕与杜比全景声影厅的现代影城，提供在线选座购票、会员储值、包场定制与影讯票价查询。",
+  "url":"https://www.shenhai-cinema.example/",
+  "telephone":"400-820-1945",
+  "priceRange":"￥45-￥128",
+  "currenciesAccepted":"CNY",
+  "paymentAccepted":"现金,银行卡,移动支付",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"滨海大道198号海岸中心F座4层",
+    "addressLocality":"滨海",
+    "addressRegion":"华东",
+    "postalCode":"200000",
+    "addressCountry":"CN"
+  },
+  "openingHoursSpecification":[{
+    "@type":"OpeningHoursSpecification",
+    "dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens":"09:00","closes":"23:30"
+  }],
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"3168"},
+  "sameAs":["https://www.shenhai-cinema.example/"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><span class="dot">●</span> 深海影院营业时间 09:00 — 23:30，会员购票享专属折扣</span>
+    <span>订票热线 400-820-1945 · 滨海大道198号海岸中心F座4层</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navrow">
+    <a class="logo" href="#top" aria-label="深海影院首页">
+      <span class="mark" aria-hidden="true">深</span>
+      <span>深海影院<small>DEEPSEA CINEMA</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">影城介绍</a></li>
+        <li><a href="#halls">特色影厅</a></li>
+        <li><a href="#movies">正在热映</a></li>
+        <li><a href="#member">会员权益</a></li>
+        <li><a href="#faq">购票答疑</a></li>
+        <li><a href="#news">影讯动态</a></li>
+        <li><a class="btn-buy" id="navBuy" href="#movies">立即选座</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap inner">
+      <div>
+        <span class="kicker">深海影院 · 沉浸式观影空间</span>
+        <h1 id="heroTitle">在<em>深海影院</em>，把一整片海底的声音搬进银幕</h1>
+        <p class="lead">
+          深海影院以高规格激光巨幕、杜比全景声与专业声学装修著称，屏幕亮度、画面层次与低频下潜经过逐厅调校，
+          无论是科幻大片的深海场景，还是文艺片的呼吸声细节，都能清晰呈现。这里提供在线选座、会员储值、
+          影厅包场与团体票务服务，让每一次观影都像潜入一片安静的蓝色海。
+        </p>
+        <div class="cta">
+          <a class="btn-primary" href="#movies">查看正在热映</a>
+          <a class="btn-ghost" href="#halls">了解特色影厅</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1100&q=70"
+             alt="深海影院放映厅内景，激光巨幕亮起，观众席排列整齐" loading="eager" width="1100" height="756">
+      </figure>
+    </div>
+    <div class="wrap hero-stats">
+      <div class="stat"><b>12</b><span>专业放映影厅</span></div>
+      <div class="stat"><b>2880座</b><span>总观影座位数</span></div>
+      <div class="stat"><b>4K</b><span>激光巨幕分辨率</span></div>
+      <div class="stat"><b>4.8分</b><span>观影口碑评分</span></div>
+    </div>
+  </section>
+
+  <!-- 影城介绍 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">About DeepSea</span>
+        <h2 id="aboutTitle">深海影院：把影厅当作一座缩小版海底剧场来设计</h2>
+        <p>深海影院从建筑声学到座椅倾角都坚持逐厅校准，希望观众走进来之后，注意力只剩下银幕与故事。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>
+            深海影院自2019年落地滨海核心商圈以来，围绕“沉浸、安静、清晰”三个关键词持续迭代。
+            影厅采用三级阶梯式排布，前后排视线落差经过人工测算，确保任意座位都不会被前排观众的头部遮挡；
+            银幕边缘与墙面之间保留了足够的暗收边，避免反射光干扰画面暗部层次。
+          </p>
+          <p>
+            在声音层面，深海影院全厅配置杜比全景声解码系统与定制吸音墙面，中高频减少刺耳反射，
+            低频下潜干净有力而不浑浊。放映机房每天开场前完成画面亮度、色温与声音通道的三项检测，
+            数据记录在册，观众可以随时向服务台查询当日检测结果。
+          </p>
+          <p>
+            深海影院的选座购票系统支持实时余票同步，购票后可凭二维码直接入场，会员积分自动累计。
+            对于学生场、亲子场、包场与团体票，影城设有专门的排期通道，减少排队等待。
+          </p>
+          <ul class="about-list">
+            <li>12个影厅分属巨幕厅、杜比全景声厅、激光厅与精品小厅四类，满足不同片目需求。</li>
+            <li>座椅间距加宽，扶手带杯托与充电接口，长时间观影依然舒适。</li>
+            <li>影厅入口实行无声走廊设计，进场与退场互不打扰。</li>
+            <li>影城提供无障碍观影位与陪同座，家庭观众可提前预约。</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=70"
+               alt="深海影院观众席，深蓝色座椅与阶梯排布，营造安静观影氛围" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 特色影厅 -->
+  <section id="halls" class="alt" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Halls</span>
+        <h2 id="hallsTitle">深海影院四类影厅，各有各的沉浸方式</h2>
+        <p>点击任意影厅卡片查看说明，喜欢的话可以点亮右上角星标，收藏你常去的那个厅。</p>
+      </div>
+      <div class="halls" id="hallList">
+        <article class="hall-card" tabindex="0">
+          <span class="fav" role="button" aria-label="收藏深海巨幕厅" aria-pressed="false">☆</span>
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70"
+                 alt="深海影院巨幕厅，超宽激光银幕与阶梯观众席" loading="lazy" width="800" height="500">
+            <span class="badge">1号厅 · 巨幕</span>
+          </div>
+          <div class="body">
+            <h3>深海巨幕厅</h3>
+            <p>22米超宽激光银幕搭配4K双机放映，暗部细节与高光层次同时保留，适合科幻、动作与海洋题材大制作。</p>
+            <div class="hall-meta">
+              <span class="chip">4K双机</span><span class="chip">482座</span><span class="chip">激光</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="hall-card" tabindex="0">
+          <span class="fav" role="button" aria-label="收藏全景声厅" aria-pressed="false">☆</span>
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70"
+                 alt="深海影院全景声厅，环绕音箱阵列与暗色调墙面吸音板" loading="lazy" width="800" height="500">
+            <span class="badge">3号厅 · 全景声</span>
+          </div>
+          <div class="body">
+            <h3>杜比全景声厅</h3>
+            <p>顶置与环绕音箱共48只，声音从头顶到侧墙连续移动，雨声、浪声、脚步方位清晰可辨。</p>
+            <div class="hall-meta">
+              <span class="chip">全景声</span><span class="chip">48只音箱</span><span class="chip">244座</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="hall-card" tabindex="0">
+          <span class="fav" role="button" aria-label="收藏激光精品厅" aria-pressed="false">☆</span>
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70"
+                 alt="深海影院激光精品厅，暖色氛围灯与宽排距座椅" loading="lazy" width="800" height="500">
+            <span class="badge">6号厅 · 精品</span>
+          </div>
+          <div class="body">
+            <h3>激光精品厅</h3>
+            <p>90座小厅设计，排距加宽、视角收窄，适合文艺片、纪录电影与首映点映活动，观影氛围更私密。</p>
+            <div class="hall-meta">
+              <span class="chip">90座</span><span class="chip">加宽排距</span><span class="chip">点映首选</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="hall-card" tabindex="0">
+          <span class="fav" role="button" aria-label="收藏亲子影厅" aria-pressed="false">☆</span>
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70"
+                 alt="深海影院亲子影厅，柔光照明与儿童安全座椅" loading="lazy" width="800" height="500">
+            <span class="badge">9号厅 · 亲子</span>
+          </div>
+          <div class="body">
+            <h3>亲子影厅</h3>
+            <p>适度提高环境照度并配置儿童安全座椅，散场通道加装软包，家庭观众可安心观影。</p>
+            <div class="hall-meta">
+              <span class="chip">软包通道</span><span class="chip">柔光照明</span><span class="chip">126座</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 正在热映 -->
+  <section id="movies" aria-labelledby="moviesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Now Showing</span>
+        <h2 id="moviesTitle">深海影院正在热映：筛选你今晚想看的那一部</h2>
+        <p>可按片名搜索或按类型筛选，喜欢某部影片点一下爱心，数字会立刻变化。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="movieSearch" placeholder="搜索片名，例如：深海" aria-label="搜索影片片名">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="按类型筛选影片">
+          <button type="button" class="on" data-type="all">全部</button>
+          <button type="button" data-type="科幻">科幻</button>
+          <button type="button" data-type="动画">动画</button>
+          <button type="button" data-type="剧情">剧情</button>
+          <button type="button" data-type="纪录">纪录</button>
+        </div>
+      </div>
+      <p class="result-info" id="resultInfo">共 6 部影片在映</p>
+
+      <div class="movies" id="movieList">
+        <article class="movie" data-type="科幻" data-name="暗流之上">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=70"
+                 alt="科幻电影《暗流之上》海报，深海光线与潜水器剪影" loading="lazy" width="600" height="900">
+            <span class="score">9.1</span>
+          </figure>
+          <div class="info">
+            <h3>暗流之上</h3>
+            <p class="sub">科幻 / 冒险 · 136分钟 · 巨幕厅推荐</p>
+            <div class="tags"><i>巨幕</i><i>全景声</i><i>2D</i></div>
+            <div class="bar">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart-mini">♡</span><span class="n">1286</span></button>
+              <button class="ticket-btn" type="button" data-film="暗流之上">选座购票</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-type="动画" data-name="珊瑚来信">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1551244072-5d12893278ab?auto=format&fit=crop&w=600&q=70"
+                 alt="动画电影《珊瑚来信》海报，彩色珊瑚与游动的小鱼" loading="lazy" width="600" height="900">
+            <span class="score">8.7</span>
+          </figure>
+          <div class="info">
+            <h3>珊瑚来信</h3>
+            <p class="sub">动画 / 家庭 · 98分钟 · 亲子厅热映</p>
+            <div class="tags"><i>亲子</i><i>2D</i><i>国语</i></div>
+            <div class="bar">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart-mini">♡</span><span class="n">942</span></button>
+              <button class="ticket-btn" type="button" data-film="珊瑚来信">选座购票</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-type="剧情" data-name="潮间带">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=70"
+                 alt="剧情片《潮间带》海报，海岸边人物的侧影" loading="lazy" width="600" height="900">
+            <span class="score">8.9</span>
+          </figure>
+          <div class="info">
+            <h3>潮间带</h3>
+            <p class="sub">剧情 / 现实 · 121分钟 · 精品厅点映</p>
+            <div class="tags"><i>精品厅</i><i>2D</i><i>点映</i></div>
+            <div class="bar">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart-mini">♡</span><span class="n">715</span></button>
+              <button class="ticket-btn" type="button" data-film="潮间带">选座购票</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-type="纪录" data-name="万米回声">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600&q=70"
+                 alt="纪录电影《万米回声》海报，深蓝色海水与探测设备" loading="lazy" width="600" height="900">
+            <span class="score">9.4</span>
+          </figure>
+          <div class="info">
+            <h3>万米回声</h3>
+            <p class="sub">纪录 / 海洋 · 104分钟 · 全景声厅特排</p>
+            <div class="tags"><i>全景声</i><i>纪录</i><i>IMAX转制</i></div>
+            <div class="bar">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart-mini">♡</span><span class="n">1533</span></button>
+              <button class="ticket-btn" type="button" data-film="万米回声">选座购票</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-type="科幻" data-name="静默航道">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70"
+                 alt="科幻电影《静默航道》海报，黑暗空间中发光的轨道" loading="lazy" width="600" height="900">
+            <span class="score">8.5</span>
+          </figure>
+          <div class="info">
+            <h3>静默航道</h3>
+            <p class="sub">科幻 / 悬疑 · 129分钟 · 巨幕厅热映</p>
+            <div class="tags"><i>巨幕</i><i>全景声</i><i>2D</i></div>
+            <div class="bar">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart-mini">♡</span><span class="n">608</span></button>
+              <button class="ticket-btn" type="button" data-film="静默航道">选座购票</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-type="动画" data-name="灯塔小海豹">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1580852300654-03c803a14e24?auto=format&fit=crop&w=600&q=70"
+                 alt="动画电影《灯塔小海豹》海报，海面与灯塔剪影" loading="lazy" width="600" height="900">
+            <span class="score">8.3</span>
+          </figure>
+          <div class="info">
+            <h3>灯塔小海豹</h3>
+            <p class="sub">动画 / 冒险 · 92分钟 · 亲子厅专场</p>
+            <div class="tags"><i>亲子</i><i>2D</i><i>周末专场</i></div>
+            <div class="bar">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart-mini">♡</span><span class="n">486</span></button>
+              <button class="ticket-btn" type="button" data-film="灯塔小海豹">选座购票</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <a class="btn-ghost-light" href="#member">查看会员购票优惠</a>
+    </div>
+  </section>
+
+  <!-- 会员权益 -->
+  <section id="member" class="dark" aria-labelledby="memberTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Membership</span>
+        <h2 id="memberTitle">深海影院会员体系：常来的人，总有更划算的打开方式</h2>
+        <p>会员权益围绕票价折扣、优先选座与专属场次设计，储值卡余额全国门店通用。</p>
+      </div>
+      <div class="member-grid">
+        <div class="member-card">
+          <div class="num">01</div>
+          <h3>优先选座权</h3>
+          <p>会员可提前两小时进入热门场次选座，巨幕厅中区黄金座位优先开放给会员，节假日同样生效。</p>
+        </div>
+        <div class="member-card">
+          <div class="num">02</div>
+          <h3>积分当钱用</h3>
+          <p>每消费1元累计1积分，100积分可抵扣1元票价，积分同时可兑换爆米花套餐与限定周边。</p>
+        </div>
+        <div class="member-card">
+          <div class="num">03</div>
+          <h3>专属点映场</h3>
+          <p>每月两场会员专享点映，映后设导演或影评人交流环节，精品厅仅对会员开放报名。</p>
+        </div>
+        <div class="member-card">
+          <div class="num">04</div>
+          <h3>免费改签一次</h3>
+          <p>开场前两小时可免费改签同价位场次一次，临时有事也不必担心浪费票款。</p>
+        </div>
+      </div>
+      <div class="price-row">
+        <div class="price-card">
+          <h4>基础储值卡</h4>
+          <div class="amount">￥300</div>
+          <ul>
+            <li>购票享 8.8 折</li>
+            <li>积分双倍累计</li>
+            <li>生日月赠观影券一张</li>
+          </ul>
+          <button class="pick" type="button" data-plan="基础储值卡 ￥300">选择此方案</button>
+        </div>
+        <div class="price-card">
+          <h4>深海畅享卡</h4>
+          <div class="amount">￥800</div>
+          <ul>
+            <li>购票享 8.2 折</li>
+            <li>每月一张指定场次免费券</li>
+            <li>免费改签两次</li>
+          </ul>
+          <button class="pick" type="button" data-plan="深海畅享卡 ￥800">选择此方案</button>
+        </div>
+        <div class="price-card">
+          <h4>年卡会员</h4>
+          <div class="amount">￥1680</div>
+          <ul>
+            <li>全年观影 7.5 折</li>
+            <li>精品厅点映优先报名</li>
+            <li>专属客服与包场折扣</li>
+          </ul>
+          <button class="pick" type="button" data-plan="年卡会员 ￥1680">选择此方案</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">深海影院购票答疑，点开看看有没有你的问题</h2>
+        <p>关于选座、退改、包场与停车的常见疑问，都在这里。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="q" type="button" aria-expanded="false">深海影院支持提前多久在线选座购票？<span class="ic">+</span></button>
+          <div class="a"><p>影城排期每日零点更新，可提前3天在线选座购票。热门场次开售后两小时内余座变化较快，建议确认时间后尽快锁定座位，支付成功即生成电子票二维码，可直接入场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="q" type="button" aria-expanded="false">买错场次可以退票或改签吗？<span class="ic">+</span></button>
+          <div class="a"><p>开场前两小时可申请改签同价位场次一次，会员享有更多改签次数；未取票的订单可在影城服务台或线上订单页申请退票，已取票订单需到场处理，具体以票面规则为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="q" type="button" aria-expanded="false">深海影院的包场和团体票怎么预约？<span class="ic">+</span></button>
+          <div class="a"><p>包场可致电400-820-1945或到服务台登记，说明厅型、日期与人数，工作人员会在一个工作日内给出方案与报价。20人以上团体票支持提前七天锁座，可按人数开具统一凭证。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="q" type="button" aria-expanded="false">影城停车和交通是否方便？<span class="ic">+</span></button>
+          <div class="a"><p>影城位于海岸中心F座4层，B2层设地下停车场，凭当日票根可享两小时停车减免；地铁滨海大道站C口出站步行约五分钟，商场一至三层设有直达影厅的观光电梯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="q" type="button" aria-expanded="false">巨幕厅和全景声厅有什么区别？<span class="ic">+</span></button>
+          <div class="a"><p>巨幕厅侧重画面尺寸与亮度，22米银幕配4K双机放映，适合大场面影片；全景声厅侧重声音的空间感，顶置与环绕音箱组成连续声场，适合音效层次丰富的作品。两者都可在线选座。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影讯动态 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">News</span>
+        <h2 id="newsTitle">深海影院近期影讯与活动安排</h2>
+        <p>排期调整、专题影展与会员活动，都在这里同步更新。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70"
+               alt="深海影院海洋主题影展现场，观众入场观看纪录电影" loading="lazy" width="700" height="394">
+          <div class="body">
+            <span class="date">2026年12月1日</span>
+            <h3>海洋影像周启动，深海影院全景声厅加排纪录场次</h3>
+            <p>本周起，全景声厅在每日19:30与21:40加排海洋题材纪录电影，映后设十分钟主创影像分享。</p>
+            <span class="more">查看排期 →</span>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70"
+               alt="深海影院巨幕厅设备升级，工程师正在校准激光放映机" loading="lazy" width="700" height="394">
+          <div class="body">
+            <span class="date">2026年11月26日</span>
+            <h3>巨幕厅完成激光放映机升级，画面亮度提升约三成</h3>
+            <p>升级后巨幕厅在2D影片放映中亮度均匀度进一步提高，暗部细节表现更稳，观众可在购票页查看检测数据。</p>
+            <span class="more">查看详情 →</span>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70"
+               alt="深海影院会员日现场，观众在服务台领取观影券" loading="lazy" width="700" height="394">
+          <div class="body">
+            <span class="date">2026年11月18日</span>
+            <h3>十二月会员日：储值满额赠票，亲子厅周末专场开放预约</h3>
+            <p>每月第二个周六为深海影院会员日，当日储值满额赠指定场次观影券，亲子厅周末专场需提前预约座位。</p>
+            <span class="more">查看详情 →</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="tag" style="color:#31c6d6;font-size:.76rem;letter-spacing:.18em;font-weight:800;">KEEP IN TOUCH</span>
+          <h2 id="subTitle">订阅深海影院影讯，第一时间收到排期与优惠</h2>
+          <p>每周一封邮件，包含新片排期、会员日提醒与影厅检测公告，随时可以退订。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="电子邮箱地址" required>
+            <button type="submit">订阅影讯</button>
+          </form>
+          <p class="form-note" id="formNote" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>深海影院</h4>
+        <p>巨幕激光、杜比全景声与精品小厅，为每一次观影提供安静清晰的沉浸空间。深海影院期待与你再次潜入银幕之海。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">影城介绍</a></li>
+          <li><a href="#halls">特色影厅</a></li>
+          <li><a href="#movies">正在热映</a></li>
+          <li><a href="#member">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">购票答疑</a></li>
+          <li><a href="#news">影讯动态</a></li>
+          <li><a href="#member">团体包场</a></li>
+          <li><a href="#movies">在线选座</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>订票热线：400-820-1945</li>
+          <li>地址：滨海大道198号海岸中心F座4层</li>
+          <li>营业时间：09:00 — 23:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 深海影院 版权所有</span>
+      <span>深海影院 · 在线选座 · 电影购票 · 会员储值</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 选座弹窗 -->
+<div class="modal" id="seatModal" role="dialog" aria-modal="true" aria-labelledby="seatTitle">
+  <div class="box">
+    <button class="close" type="button" data-close aria-label="关闭选座窗口">×</button>
+    <h3 id="seatTitle">在线选座</h3>
+    <p id="seatFilm">请选择座位，最多可选 4 个。</p>
+    <div class="seat-row" id="seatGrid"></div>
+    <button class="confirm" type="button" id="seatConfirm">确认选座</button>
+  </div>
+</div>
+
+<!-- 方案弹窗 -->
+<div class="modal" id="planModal" role="dialog" aria-modal="true" aria-labelledby="planTitle">
+  <div class="box">
+    <button class="close" type="button" data-close aria-label="关闭会员方案窗口">×</button>
+    <h3 id="planTitle">会员方案确认</h3>
+    <p id="planText">你已选择该方案，到服务台或线上会员中心即可开通。</p>
+    <button class="confirm" type="button" id="planConfirm">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 影视筛选 + 搜索 */
+  var movieList = document.getElementById('movieList');
+  var movies = Array.prototype.slice.call(movieList.querySelectorAll('.movie'));
+  var filters = document.getElementById('filters');
+  var searchInput = document.getElementById('movieSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultInfo = document.getElementById('resultInfo');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    movies.forEach(function(m){
+      var typeOk = (currentType === 'all') || (m.dataset.type === currentType);
+      var nameOk = !kw || m.dataset.name.toLowerCase().indexOf(kw) > -1;
+      var show = typeOk && nameOk;
+      m.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    resultInfo.textContent = count > 0
+      ? '共 ' + count + ' 部影片在映' + (kw ? '，关键词「' + searchInput.value.trim() + '」' : '')
+      : '没有匹配的影片，试试其他片名或切换类型';
+  }
+
+  filters.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-type]');
+    if(!btn) return;
+    filters.querySelectorAll('button').forEach(function(b){ b.classList.remove('on'); });
+    btn.classList.add('on');
+    currentType = btn.dataset.type;
+    applyFilter();
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  movieList.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var numEl = btn.querySelector('.n');
+    var icon = btn.querySelector('.heart-mini');
+    var on = btn.classList.toggle('on');
+    var n = parseInt(numEl.textContent, 10) || 0;
+    numEl.textContent = on ? n + 1 : Math.max(0, n - 1);
+    icon.textContent = on ? '♥' : '♡';
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+
+  /* 影厅收藏 */
+  var hallList = document.getElementById('hallList');
+  hallList.addEventListener('click', function(e){
+    var fav = e.target.closest('.fav');
+    if(!fav) return;
+    e.stopPropagation();
+    var on = fav.classList.toggle('on');
+    fav.textContent = on ? '★' : '☆';
+    fav.setAttribute('aria-pressed', on ? 'true' : 'false');
+    showToast(on ? '已收藏该影厅' : '已取消收藏');
+  });
+  hallList.addEventListener('keydown', function(e){
+    if((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('hall-card')){
+      e.preventDefault();
+      e.target.classList.add('is-active');
+      setTimeout(function(){ e.target.classList.remove('is-active'); }, 900);
+    }
+  });
+
+  /* 选座弹窗 */
+  var seatModal = document.getElementById('seatModal');
+  var seatGrid = document.getElementById('seatGrid');
+  var seatFilm = document.getElementById('seatFilm');
+  var selectedSeats = [];
+  var MAX_SEAT = 4;
+
+  function buildSeats(){
+    seatGrid.innerHTML = '';
+    selectedSeats = [];
+    for(var i = 1; i <= 12; i++){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = i + '号';
+      b.dataset.seat = i + '号';
+      seatGrid.appendChild(b);
+    }
+  }
+
+  function openModal(el){
+    el.classList.add('show');
+  }
+  function closeModal(el){
+    el.classList.remove('show');
+  }
+
+  movieList.addEventListener('click', function(e){
+    var btn = e.target.closest('.ticket-btn');
+    if(!btn) return;
+    var film = btn.dataset.film;
+    seatFilm.textContent = '《' + film + '》· 请选择座位，最多可选 4 个。';
+    buildSeats();
+    openModal(seatModal);
+  });
+
+  seatGrid.addEventListener('click', function(e){
+    var b = e.target.closest('button');
+    if(!b) return;
+    var seat = b.dataset.seat;
+    var idx = selectedSeats.indexOf(seat);
+    if(idx > -1){
+      selectedSeats.splice(idx, 1);
+      b.classList.remove('on');
+    }else{
+      if(selectedSeats.length >= MAX_SEAT){
+        showToast('最多选择 ' + MAX_SEAT + ' 个座位');
+        return;
+      }
+      selectedSeats.push(seat);
+      b.classList.add('on');
+    }
+  });
+
+  document.getElementById('seatConfirm').addEventListener('click', function(){
+    if(selectedSeats.length === 0){
+      showToast('请先选择座位');
+      return;
+    }
+    closeModal(seatModal);
+    showToast('已为你锁定 ' + selectedSeats.join('、') + ' 座位');
+  });
+
+  /* 会员方案 */
+  var planModal = document.getElementById('planModal');
+  var planText = document.getElementById('planText');
+  document.getElementById('member').addEventListener('click', function(e){
+    var btn = e.target.closest('.pick');
+    if(!btn) return;
+    planText.textContent = '你已选择「' + btn.dataset.plan + '」。到深海影院服务台出示此提示，或在线上会员中心完成开通，即可即时享受对应权益。';
+    openModal(planModal);
+  });
+  document.getElementById('planConfirm').addEventListener('click', function(){
+    closeModal(planModal);
+    showToast('已记录你的会员方案选择');
+  });
+
+  /* 弹窗关闭 */
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m || e.target.hasAttribute('data-close')) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.show').forEach(closeModal);
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!/^[\w.+-]+@[\w-]+\.[\w.-]+$/.test(v)){
+      formNote.textContent = '邮箱格式不正确，请检查后重试。';
+      formNote.style.color = '#ffb3b3';
+      subEmail.focus();
+      return;
+    }
+    formNote.textContent = '订阅成功，下一期深海影院影讯将发送至 ' + v;
+    formNote.style.color = '#7fe4f5';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注深海影院');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 顶部选座按钮 */
+  document.getElementById('navBuy').addEventListener('click', function(){
+    showToast('已跳转到正在热映影片列表');
+  });
+
+})();
+</script>
+</body>
+  </html>
